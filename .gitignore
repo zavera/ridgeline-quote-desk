@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+ridgeline-quote-desk.zip
+.DS_Store
+.claude/
